@@ -1,0 +1,47 @@
+    /* Reset */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: Inter, sans-serif;
+        background: #ffffff;
+        color: #222;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    button {
+        cursor: pointer;
+        border: none;
+        outline: none;
+        font-family: inherit;
+    }
+
+    img {
+        width: 100%;
+        display: block;
+    }
+
+    .container {
+        width: 1200px;
+        margin: auto;
+    }
+
+    section {
+        width: 100%;
+    }

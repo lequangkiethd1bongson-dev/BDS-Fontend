@@ -1,0 +1,205 @@
+.property-section {
+
+    background: #f6f8fc;
+
+    padding: 90px 0;
+
+}
+
+.container {
+
+    width: 1200px;
+
+    margin: auto;
+
+}
+
+.property-section h2 {
+
+    font-size: 42px;
+
+    margin-bottom: 45px;
+
+    color: #16223b;
+
+    font-weight: 700;
+
+}
+
+.property-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+.property-card {
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+    transition: .3s;
+
+}
+
+.property-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .18);
+
+}
+
+.property-image {
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+}
+
+.property-content {
+
+    padding: 22px;
+
+}
+
+.property-content h3 {
+
+    font-size: 23px;
+
+    color: #1f2d3d;
+
+    margin-bottom: 10px;
+
+}
+
+.location {
+
+    color: #666;
+
+    margin-bottom: 18px;
+
+    font-size: 15px;
+
+}
+
+.info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+
+    color: #555;
+
+    font-size: 15px;
+
+}
+
+.price-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.price {
+
+    font-size: 25px;
+
+    color: #168bff;
+
+    font-weight: bold;
+
+}
+
+.detail {
+
+    color: #168bff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+}
+
+.detail:hover {
+
+    text-decoration: underline;
+
+}
+
+.view-more {
+
+    text-align: center;
+
+    margin-top: 55px;
+
+}
+
+.view-more button {
+
+    padding: 15px 42px;
+
+    background: #1997ff;
+
+    color: #fff;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+.view-more button:hover {
+
+    background: #0c84ea;
+
+}
+
+@media(max-width:992px) {
+
+    .property-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .container {
+
+        width: 90%;
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .property-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
